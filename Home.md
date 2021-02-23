@@ -1,1 +1,1 @@
-Welcome to the blackdevs.london wiki!
+Welcome to the blackdevs.uk wiki!
