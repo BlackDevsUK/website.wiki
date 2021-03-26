@@ -6,3 +6,9 @@ Contributors should download the [appropriate plugin](https://editorconfig.org/#
 
 ## Package Manager
 We use <package manager> as standard
+
+***
+
+## References
+1. [Why You Should Use ESLint, Prettier & EditorConfig](https://blog.theodo.com/2019/08/why-you-should-use-eslint-prettier-and-editorconfig-together/)
+1. [Using ESLint and Prettier in a TypeScript Project](https://robertcooper.me/post/using-eslint-and-prettier-in-a-typescript-project)
